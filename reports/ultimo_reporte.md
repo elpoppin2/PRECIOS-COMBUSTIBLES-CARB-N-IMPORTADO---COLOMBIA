@@ -1,6 +1,6 @@
 # Monitor de carbón importado — Puerto Conchán
 
-_Actualizado: 2026-11-09 · Último mes con índice de referencia: 2026-10_
+_Actualizado: 2026-11-16 · Último mes con índice de referencia: 2026-10_
 
 ## Alertas
 
