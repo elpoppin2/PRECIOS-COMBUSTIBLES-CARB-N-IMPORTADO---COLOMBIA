@@ -1,6 +1,6 @@
 # Monitor de carbón importado — Puerto Conchán
 
-_Actualizado: 2026-11-24 · Último mes con índice de referencia: 2026-10_
+_Actualizado: 2026-12-01 · Último mes con índice de referencia: 2026-10_
 
 ## Alertas
 
@@ -71,7 +71,7 @@ Spec 6000 kcal/kg NAR. Ratio Colombia/API2: 0.850 (valor por defecto); Colombia/
 | fred | 281 | ✅ OK |
 | banco_mundial | 282 | ✅ OK |
 | bcrp | 95 | ✅ OK |
-| comtrade | 62 | ✅ OK |
+| comtrade | 54 | ✅ OK |
 | investing | 0 | — sin archivos |
 | manual | 0 | — sin archivos |
 
