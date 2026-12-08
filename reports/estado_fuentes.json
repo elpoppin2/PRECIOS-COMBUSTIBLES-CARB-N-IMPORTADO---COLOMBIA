@@ -1,7 +1,7 @@
 [
  {
   "fuente": "fred",
-  "observaciones": 281,
+  "observaciones": 283,
   "series": [
    "brent",
    "carbon_newcastle_fob",
@@ -11,7 +11,7 @@
  },
  {
   "fuente": "banco_mundial",
-  "observaciones": 282,
+  "observaciones": 285,
   "series": [
    "brent_bm",
    "carbon_bm_australia_fob",
@@ -21,7 +21,7 @@
  },
  {
   "fuente": "bcrp",
-  "observaciones": 95,
+  "observaciones": 96,
   "series": [
    "fx_pen_usd"
   ],
